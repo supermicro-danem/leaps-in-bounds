@@ -24,3 +24,7 @@ The `schur` and `weak-schur` families were extended from k <= 9 to k <= 14. A li
 - WS(10..14): Rowley (arXiv:2011.11292) states WS(10) >= 70778 (70782 in v1-v3, from an S(9) value 1 too large). Ageron et al. give 71256, 243794, 815314 (Table 2) and, as the largest entries of Table 4, WS(13) >= 2649772 and WS(14) >= 8560800; these are the only stated bounds for WS(13) and WS(14). Özdemir gives WS(10) >= 71340 = 42 * 1698 + 24.
 - Upper bounds for both families at k = 10..14 are the general formulas already used for k <= 9 (Schur, Greenwood-Gleason, Irving, Wan, Fettes-Kramer-Radziszowski via `S(k) <= R_k(3) - 2`, and Irving and Bornsztein for WS), evaluated; no source states a better bound for these k.
 - Not recorded because no source states them: values from Abbott-Hanson, Fredricksen-Sweet or the WS recurrences (`WS(n + 1) >= 4 S(n) + 2`, `WS(n + 2) >= 13 S(n) + 8`, `WS(n + 3) >= 42 S(n) + 24`) applied to the newer S records, and `WS(n) >= S(n)`.
+
+## McKenna's S(11) construction (2026-12-02)
+
+- [S(11) >= 204588](../certificates/schur/schur-11-lower-204588.yml) is the explicit partition in McKenna's Corollary 3, recovered by OpenAI Codex from the v1.1.0 archive (`mckenna-2026`). Its `check_recursive_bounds.py` applies the width-380 S-template of Ageron et al. (arXiv:2112.03175v2, Theorem 2.3 and Table 7) to `schur6-538.word`. The five ordinary classes in the archive agree with the paper's table. The special class starts at column 149, giving 538 full rows and a tail of 148 entries.
