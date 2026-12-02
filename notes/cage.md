@@ -124,3 +124,9 @@ An AI agent (Claude) imported eleven graphs from three Zenodo deposits by S. Tag
 - The girth-9 deposit has two versions. Its rows are dated by the first (2026-11-09), since Zenodo lists the same sizes and MD5 checksums for the k = 6 and k = 7 files in both versions; only the second version's files were downloaded.
 - (18,7) 10384 and (20,7) 14418 are three below Abreu et al.'s 2q^3 + 2q^2 - q for q = 17 and 19. Canli's (18,7) 10260 and (20,7) 14300 on House of Graphs (above) would be smaller still; they weren't checked and aren't in the history.
 - Not imported: (16,8) 8064, which is above Bamberg, Bishnoi and Royle's 8032; (8,11) 39177, (9,11) 74368 and (10,11) 132811, and the girth-9 graphs for k = 8..20, which weren't downloaded: each has 38871 or more vertices, and the largest file is 189 MB.
+
+## Three published girth-5 witnesses (2026-12-02)
+
+Codex converted Leif K. Jørgensen's [96-vertex adjacency list](https://people.math.aau.dk/~leif/research/girth5/96.html) and [336-vertex adjacency list](https://people.math.aau.dk/~leif/research/girth5/336) to sparse6, keeping the vertex labels. The bounds are n(9,5) <= 96 and n(16,5) <= 336.
+
+Codex reconstructed Gordon Royle's 80-vertex graph using [Jørgensen's Aalborg report R-2005-05](https://vbn.aau.dk/ws/files/112812/R-2005-05.pdf), Example 13 and Theorem 3. In each coset of the order-5 subgroup, the two internal cycles use steps 1 and 2 in the exponent of y. The result is isomorphic to the LCF(4,20) graph in Table 4 of [Exoo and Goedgebeur](https://arxiv.org/abs/1805.06713), confirming the graph used for n(8,5) <= 80. The stock witness checker passed all three graphs.

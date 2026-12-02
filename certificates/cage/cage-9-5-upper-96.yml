@@ -1,0 +1,12 @@
+constant: cage-9-5
+bound: upper
+value: 96
+kind: witness
+witness:
+  format: sparse6
+  file: cage-9-5-upper-96.s6
+submitted_by: supermicro-danem
+date: '2026-12-02'
+source: jorgensen-2005
+notes: Leif K. Jørgensen's construction, converted by Codex to sparse6 with the original
+  vertex labels from the author's adjacency list (https://people.math.aau.dk/~leif/research/girth5/96.html).
