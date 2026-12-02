@@ -4269,6 +4269,20 @@ juille-1995:
   notes: "Figure 3 and Section 4: two networks for 13 inputs with 45 comparators, one fewer than the best known before (46)."
   added_by: daniel-munro
 
+baddar-batcher-2007:
+  string: "S.W. Al-Haj Baddar, K.E. Batcher, An 11-step sorting network for 18 elements, Kent State University, Technical Report TR-KSU-CS-2007-06."
+  date: "2007-09-19"
+  url: "https://www.kent.edu/sites/default/files/TR-KSU-CS-2007-06.pdf#page=3"
+  notes: "Figure 5 gives the 18-input network. Fixing the highest wire at the maximum value gives an 11-step network for 17 inputs. The date is given in the authors' 2008 Sortnet report (reference 4) and in Al-Haj Baddar's CV. Published in Parallel Processing Letters in 2009. Al-Haj Baddar's dissertation, Figure 6.2, gives a comparator list."
+  added_by: supermicro-danem
+
+baddar-batcher-2008:
+  string: "S.W. Al-Haj Baddar, K.E. Batcher, A 12-step sorting network for 22 elements, Kent State University, Technical Report TR-KSU-CS-2008-05."
+  date: "2008-09-05"
+  url: "https://www-s3-live.kent.edu/s3fs-root/s3fs-public/TR-KSU-CS-2008-05.pdf#page=5"
+  notes: "Figures 5 and 6 give the diagram and comparator list for 22 inputs. Fixing the highest wires at the maximum value gives 12-step networks for 19 through 21 inputs. Ehlers and Müller (2014), pp. 1-2, credit this report for the depth bounds on 19 to 22 inputs. The date is given in Al-Haj Baddar's CV."
+  added_by: supermicro-danem
+
 baddar-batcher-2009:
   string: "S.W. Al-Haj Baddar, K.E. Batcher, An 11-step sorting network for 18 elements, Parallel Processing Letters 19 (2009) 97-103."
   date: "2009-03"
