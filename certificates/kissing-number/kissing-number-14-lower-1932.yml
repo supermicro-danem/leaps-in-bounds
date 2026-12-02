@@ -1,0 +1,18 @@
+constant: kissing-number-14
+bound: lower
+value: 1932
+kind: witness
+witness:
+  format: vectors
+  file: kissing-number-14-lower-1932.txt
+submitted_by: supermicro-danem
+date: 2026-12-02
+source: ganzhinov-2022
+notes: >-
+  Reconstructed by Codex from Mikhail Ganzhinov's Highly symmetric lines,
+  Section 5.5. The nine cross polytopes partition the 126 E7 roots in seven
+  coordinates. The 1512 paired vectors come from ordered orthogonal roots in
+  the same cross polytope. Two diagonal copies of the E7 roots and two copies
+  of the D7 roots in the separate coordinate blocks supply the remaining
+  420 vectors. Realifying and scaling by 2 sqrt(2) gives integer
+  coordinates and squared norm 8.

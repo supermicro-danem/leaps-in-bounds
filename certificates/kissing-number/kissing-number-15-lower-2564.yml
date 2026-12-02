@@ -1,0 +1,21 @@
+constant: kissing-number-15
+bound: lower
+value: 2564
+kind: witness
+witness:
+  format: vectors
+  file: kissing-number-15-lower-2564.txt
+submitted_by: supermicro-danem
+date: 2026-12-02
+source: leech-sloane-1970
+notes: >-
+  Reconstructed by Codex from John Leech and Neil Sloane's 2564-contact
+  arrangement, announced in New sphere packings in dimensions 9-15,
+  Table 1, with explicit layers in Sphere packings and error-correcting
+  codes, Section 4.3. The central layer uses the 91 cyclic tetrads and
+  28 signed coordinate vectors. A shortened extended Hamming code and
+  its coset supply the two layers of 512, with parity-check columns
+  paired to have the same binary sum. The outer layers each use 28
+  vectors supported on seven coordinate pairs. Doubling all coordinates
+  and writing the last coordinate m sqrt(2) as (m, m) gives integer
+  vectors of squared norm 16 in a 15-dimensional subspace.
