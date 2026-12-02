@@ -1,0 +1,18 @@
+constant: degree-diameter-14-4
+bound: lower
+value: 9720
+kind: witness
+witness:
+  format: sparse6
+  file: degree-diameter-14-4-lower-9720.s6.xz
+submitted_by: supermicro-danem
+date: 2026-12-02
+source: bhakar-2026-10-27
+notes: >-
+  Nishant Bhakar's route-chart lift with controller Cay(SL(2,3) × Z_5)
+  and fibres F_3^4. OpenAI Codex (GPT-6.2 Sol) reconstructed it from the
+  published chart parameters at
+  https://github.com/f4t4nt/degree-diameter-graphs/tree/d1f7410480e0acf82adc39443a13dfa224ae8125/graphs/deg14/dia4
+  (2026-10-18), matched all 68,040 edges and their vertex numbering against
+  the author's edge list, and encoded the reconstruction as xz-compressed
+  sparse6. The graph is 14-regular and has diameter 4.

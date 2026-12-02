@@ -89,7 +89,14 @@ An AI agent (Claude) converted 20 adjacency lists from six of Yugeswardeenoo's Z
 - 2 are below the record but above the certificate here: (10,4) 2629 (the record is Comellas' 2632, which has no file) and (14,4) 8443 (the record is Bhakar's 9720).
 - Not imported: (12,5) 42352, whose sparse6 is 529 kB even with xz, just over the size limit. Renumbering its vertices might compress it enough.
 - The DOIs in `literature/sources.yml` for these deposits are sometimes Zenodo's concept DOI. The files are under the version's own record id (for example 23624117 resolves to version 23691325, and 23936152 to 23936153), which is what `https://zenodo.org/api/records/<id>` returns in `id`.
-- de Messieres' deposit (zenodo.23176213) now holds only the (5,7) graph on 5894 vertices, so his (7,4) 684 wasn't available from its latest version. Graphs above 45,000 vertices and the Cayley parameter files (`.json`) weren't tried.
+- de Messieres' version 4 (zenodo.23176213) holds only the (5,7) graph on 5894 vertices. His (7,4) 684 is in version 3, as noted below. Graphs above 45,000 vertices and the Cayley parameter files (`.json`) weren't tried.
+
+## Two published diameter-4 witnesses recovered (2026-12-02)
+
+- **(7,4) 684**: Michel de Messieres' [Zenodo version 3](https://doi.org/10.5281/zenodo.23167440) has `graph_7_4_n684.txt`, a zero-based edge list. OpenAI Codex checked the file against the author's SHA-256 checksum and converted it to sparse6 with the same vertex numbering. The graph is 7-regular with 2,394 edges.
+- **(14,4) 9720**: Nishant Bhakar's [2026-10-18 commit](https://github.com/f4t4nt/degree-diameter-graphs/tree/d1f7410480e0acf82adc39443a13dfa224ae8125/graphs/deg14/dia4) contains the controller, fibre charts and edge list. OpenAI Codex used right multiplication by the three forward controller generators, taking three neighbours for each line chart and one for the affine chart. The reconstruction matched the published 68,040 undirected edges with the same vertex numbering. The graph is 14-regular, and the xz-compressed sparse6 is 60,852 bytes.
+
+The checker accepted both graphs at diameter 4, and each failed the diameter-at-most-3 check.
 
 ## Rajiv's deposited graphs imported (2026-12-01)
 

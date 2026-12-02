@@ -1,0 +1,16 @@
+constant: degree-diameter-7-4
+bound: lower
+value: 684
+kind: witness
+witness:
+  format: sparse6
+  file: degree-diameter-7-4-lower-684.s6
+submitted_by: supermicro-danem
+date: 2026-12-02
+notes: >-
+  Michel de Messieres' lift of a two-vertex voltage graph over Z_38 ⋊ Z_9,
+  published in version 3 of his Zenodo deposit (2026-10-05,
+  https://doi.org/10.5281/zenodo.23167440). The CC BY 4.0 file
+  graph_7_4_n684.txt was checked against the author's SHA256SUMS.txt and
+  converted to sparse6 with the original vertex numbering by OpenAI Codex
+  (GPT-6.2 Sol). The graph has 684 vertices, is 7-regular and has diameter 4.
