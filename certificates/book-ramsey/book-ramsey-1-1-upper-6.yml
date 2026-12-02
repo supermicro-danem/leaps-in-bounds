@@ -1,0 +1,15 @@
+constant: book-ramsey-1-1
+bound: upper
+value: 6
+kind: lean
+lean:
+  module: LeapsInBounds.Proofs.BookRamsey11
+  theorem: LeapsInBounds.Proofs.BookRamsey11.upper
+submitted_by: supermicro-danem
+date: 2026-12-02
+notes: >-
+  Codex (GPT-6.2 Sol) adapted the repository's Ramsey33 proof to the book
+  statement. Some three of the five other vertices have the same edge color
+  to vertex zero. They either give a triangle of that color with vertex
+  zero or form a triangle of the opposite color. Each triangle supplies a
+  one-page book with a singleton page set.

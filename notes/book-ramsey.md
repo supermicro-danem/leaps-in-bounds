@@ -82,3 +82,13 @@ In particular `(3, 10)` stays at its monotonicity baseline: no circulant, two-bl
 
 - Only one of the 14 blank lower-bound cells in Table IXa (`n <= 11`) remains at its monotonicity baseline: `(3, 10)` (`L_mono = 25`, now with a witness; the searches above found nothing on 25 vertices). `(4, 10)` now has `R(B_4, B_10) >= 28` (27-vertex 3-block circulant over `Z/9Z`, found with a tabu search; upper bound `30`), and `(8, 11)` has `R(B_8, B_11) >= 38` (37-vertex witness; upper bound `40`). `(7, 10)` and `(7, 11)` aren't blank: `R(B_7, B_10) = 36` (Nikiforov and Rousseau 2004) and `R(B_7, B_11) >= 37` are already recorded.
 - Six pairs `(3, 9)`, `(4, 8)`, `(5, 8)`, `(6, 9)`, `(6, 10)` and `(6, 11)` now sit at `upper - 1`; any further `+1` lower-bound construction or matching `upper - 1` UNSAT proof would determine the exact book Ramsey number.
+
+## One-page books (2026-12-02)
+
+The published unverified-bounds data listed `R(B_1, B_1) <= 6` as a
+literature bound without a certificate. Codex (GPT-6.2 Sol) adapted the
+existing `R(3, 3) <= 6` proof: of the five other vertices, three meet vertex
+zero in the same color. An edge of that color among those three gives a
+triangle with vertex zero. Otherwise the three form a triangle in the other
+color. The certificate `book-ramsey-1-1-upper-6` uses the third vertex of the
+triangle as the singleton page set.
